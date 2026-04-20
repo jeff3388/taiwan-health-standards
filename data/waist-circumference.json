@@ -1,0 +1,58 @@
+{
+  "_meta": {
+    "source": [
+      "衛生福利部 — 代謝症候群診斷標準 (https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=485&pid=5285)",
+      "International Diabetes Federation (IDF) — Metabolic Syndrome Consensus 2006 (Asia-Pacific criteria)"
+    ],
+    "updated": 2023,
+    "notes": "Taiwan uses Asian-specific waist circumference thresholds, which are lower than Western cutoffs. The IDF Asian criteria (male ≥90 cm, female ≥80 cm) align with Taiwan MoHW guidelines."
+  },
+
+  "abdominal_obesity_thresholds": {
+    "male":   { "threshold_cm": 90, "label_zh": "腹部肥胖警戒值（男性）" },
+    "female": { "threshold_cm": 80, "label_zh": "腹部肥胖警戒值（女性）" }
+  },
+
+  "metabolic_syndrome_criteria": {
+    "_note": "Metabolic syndrome (代謝症候群) is diagnosed when ≥3 of these 5 criteria are met.",
+    "criteria": [
+      {
+        "id": "waist",
+        "name_zh": "腹部肥胖",
+        "threshold": "男性腰圍 ≥ 90 cm；女性腰圍 ≥ 80 cm"
+      },
+      {
+        "id": "triglycerides",
+        "name_zh": "血脂異常（三酸甘油酯偏高）",
+        "threshold": "空腹三酸甘油酯 ≥ 150 mg/dL，或服用降血脂藥物"
+      },
+      {
+        "id": "hdl",
+        "name_zh": "血脂異常（高密度脂蛋白膽固醇偏低）",
+        "threshold": "男性 HDL < 40 mg/dL；女性 HDL < 50 mg/dL，或服用降血脂藥物"
+      },
+      {
+        "id": "blood_pressure",
+        "name_zh": "血壓偏高",
+        "threshold": "收縮壓 ≥ 130 mmHg 或舒張壓 ≥ 85 mmHg，或服用降血壓藥物"
+      },
+      {
+        "id": "blood_glucose",
+        "name_zh": "空腹血糖偏高",
+        "threshold": "空腹血糖 ≥ 100 mg/dL，或服用降血糖藥物"
+      }
+    ]
+  },
+
+  "comparison_with_western_standards": {
+    "_note": "Asian populations show higher metabolic risk at lower waist circumference values compared to Western populations.",
+    "western_who": {
+      "male_threshold_cm": 102,
+      "female_threshold_cm": 88
+    },
+    "taiwan_idf_asian": {
+      "male_threshold_cm": 90,
+      "female_threshold_cm": 80
+    }
+  }
+}

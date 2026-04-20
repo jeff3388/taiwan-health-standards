@@ -1,0 +1,89 @@
+{
+  "_meta": {
+    "source": [
+      "衛生福利部 — 國人膳食營養素參考攝取量（第八版，2020）(https://www.hpa.gov.tw/Pages/ashx/File.ashx?FilePath=~/File/Attach/14683/File_14383.pdf)"
+    ],
+    "updated": 2020,
+    "edition": "第八版 (8th edition)",
+    "notes": "DRIs (膳食營養素參考攝取量) are updated approximately every 5 years. Values below represent Recommended Dietary Allowance (RDA) or Adequate Intake (AI) for healthy adults. Therapeutic amounts differ and require medical supervision."
+  },
+
+  "macronutrients": {
+    "energy": {
+      "_note": "Estimated Energy Requirement (EER) depends on age, sex, body weight, height, and activity level. TDEE calculation is required for individual estimates.",
+      "reference_tool": "https://metabolab.tw/calculators/tdee"
+    },
+    "protein": {
+      "rda_g_per_kg_body_weight": 0.9,
+      "rda_example_70kg_adult_g": 63,
+      "upper_limit_note": "No established UL; intakes > 2.0 g/kg not recommended for most healthy adults without clinical indication"
+    },
+    "total_fat": {
+      "amdr_percent_of_energy": { "min": 20, "max": 30 }
+    },
+    "saturated_fat": {
+      "recommendation": "< 10% of total energy intake"
+    },
+    "carbohydrates": {
+      "amdr_percent_of_energy": { "min": 50, "max": 65 },
+      "added_sugar_limit_percent": 10
+    },
+    "dietary_fiber": {
+      "ai_g_per_day": {
+        "adult_male": 25,
+        "adult_female": 25
+      }
+    }
+  },
+
+  "key_micronutrients": {
+    "vitamin_c": {
+      "rda_mg_per_day": {
+        "adult_male": 100,
+        "adult_female": 100,
+        "pregnant": 110,
+        "lactating": 140
+      },
+      "upper_limit_mg_per_day": 2000,
+      "note": "Smokers require an additional 35 mg/day"
+    },
+    "vitamin_d": {
+      "ai_ug_per_day": {
+        "adult_18_50": 10,
+        "adult_51_plus": 15
+      },
+      "upper_limit_ug_per_day": 50,
+      "note": "1 μg = 40 IU. Many Taiwanese adults are insufficient despite low latitude due to sun avoidance behaviors."
+    },
+    "calcium": {
+      "rda_mg_per_day": {
+        "adult_19_50": 1000,
+        "adult_51_plus": 1200
+      },
+      "upper_limit_mg_per_day": 2500
+    },
+    "iron": {
+      "rda_mg_per_day": {
+        "adult_male": 10,
+        "adult_female_premenopausal": 15,
+        "adult_female_postmenopausal": 10,
+        "pregnant": 45
+      },
+      "upper_limit_mg_per_day": 40
+    },
+    "sodium": {
+      "ai_mg_per_day": 2300,
+      "who_recommendation_mg_per_day": 2000,
+      "taiwan_average_intake_mg_per_day": 4600,
+      "note": "Average Taiwanese intake (~4,600 mg/day) is more than double the WHO recommendation, primarily from soy sauce, preserved foods, and eating out."
+    },
+    "omega3": {
+      "ai_g_per_day": {
+        "adult_male": 1.6,
+        "adult_female": 1.1
+      },
+      "epa_dha_recommendation_g_per_day": 0.25,
+      "note": "Taiwan DRIs specify ALA AI. EPA+DHA recommendation of ≥0.25 g/day follows international cardiovascular guidelines."
+    }
+  }
+}

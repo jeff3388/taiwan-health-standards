@@ -1,0 +1,61 @@
+{
+  "_meta": {
+    "source": [
+      "台灣高血壓學會 — 2022 台灣高血壓治療指引 (https://www.hypertension.org.tw/)",
+      "衛生福利部國民健康署 — 成人預防保健手冊"
+    ],
+    "updated": 2022,
+    "notes": "Values in mmHg. Classification is based on measurements taken at rest after ≥5 minutes sitting, using standardized equipment. Two readings averaged."
+  },
+
+  "classification": [
+    {
+      "category": "normal",
+      "label_zh": "正常血壓",
+      "systolic_mmhg": { "max": 119 },
+      "diastolic_mmhg": { "max": 79 },
+      "recommendation_zh": "維持健康生活習慣，每年量測"
+    },
+    {
+      "category": "elevated",
+      "label_zh": "血壓偏高（高血壓前期）",
+      "systolic_mmhg": { "min": 120, "max": 129 },
+      "diastolic_mmhg": { "max": 79 },
+      "recommendation_zh": "改善生活型態：減鈉、規律運動、維持健康體重"
+    },
+    {
+      "category": "hypertension_stage1",
+      "label_zh": "第一期高血壓",
+      "systolic_mmhg": { "min": 130, "max": 139 },
+      "diastolic_mmhg": { "min": 80, "max": 89 },
+      "recommendation_zh": "生活型態介入；依心血管風險評估是否需藥物治療，建議就醫"
+    },
+    {
+      "category": "hypertension_stage2",
+      "label_zh": "第二期高血壓",
+      "systolic_mmhg": { "min": 140 },
+      "diastolic_mmhg": { "min": 90 },
+      "recommendation_zh": "建議就醫評估，通常需要藥物治療"
+    },
+    {
+      "category": "hypertensive_crisis",
+      "label_zh": "高血壓危象",
+      "systolic_mmhg": { "min": 180 },
+      "diastolic_mmhg": { "min": 120 },
+      "recommendation_zh": "立即就醫"
+    }
+  ],
+
+  "home_monitoring_target": {
+    "_note": "Home blood pressure monitoring (HBPM) uses slightly lower targets than clinic measurements.",
+    "target_systolic_mmhg": 130,
+    "target_diastolic_mmhg": 80,
+    "source": "台灣高血壓學會 2022"
+  },
+
+  "metabolic_syndrome_threshold": {
+    "_note": "For metabolic syndrome diagnosis (see waist-circumference.json), the blood pressure criterion is lower.",
+    "systolic_mmhg": 130,
+    "diastolic_mmhg": 85
+  }
+}

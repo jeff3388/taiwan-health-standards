@@ -1,0 +1,66 @@
+{
+  "_meta": {
+    "source": [
+      "中華民國糖尿病學會 — 2022 台灣糖尿病診療指引 (https://www.diabetes.org.tw/)",
+      "衛生福利部國民健康署 — 成人預防保健"
+    ],
+    "updated": 2022,
+    "notes": "Fasting = no caloric intake for ≥8 hours. Diagnosis requires confirmation on two separate occasions. HbA1c reflects average blood glucose over ~3 months."
+  },
+
+  "classification": {
+    "fasting_plasma_glucose_mg_dl": [
+      {
+        "category": "normal",
+        "label_zh": "正常空腹血糖",
+        "range": { "max": 99 }
+      },
+      {
+        "category": "impaired_fasting_glucose",
+        "label_zh": "空腹血糖異常（糖尿病前期）",
+        "range": { "min": 100, "max": 125 }
+      },
+      {
+        "category": "diabetes",
+        "label_zh": "糖尿病",
+        "range": { "min": 126 },
+        "note": "Requires confirmation on two separate days"
+      }
+    ],
+    "hba1c_percent": [
+      {
+        "category": "normal",
+        "label_zh": "正常",
+        "range": { "max": 5.6 }
+      },
+      {
+        "category": "prediabetes",
+        "label_zh": "糖尿病前期",
+        "range": { "min": 5.7, "max": 6.4 }
+      },
+      {
+        "category": "diabetes",
+        "label_zh": "糖尿病",
+        "range": { "min": 6.5 }
+      }
+    ],
+    "ogtt_2h_plasma_glucose_mg_dl": {
+      "_note": "Oral Glucose Tolerance Test (75g). Used for gestational diabetes screening and when fasting values are borderline.",
+      "normal": { "max": 139 },
+      "impaired_glucose_tolerance": { "min": 140, "max": 199 },
+      "diabetes": { "min": 200 }
+    }
+  },
+
+  "treatment_targets_for_diagnosed_diabetes": {
+    "_note": "Targets for patients already diagnosed with type 2 diabetes. Individualized based on age, comorbidities, and hypoglycemia risk.",
+    "hba1c_general_target_percent": 7.0,
+    "fasting_glucose_mg_dl": { "min": 80, "max": 130 },
+    "postprandial_2h_glucose_mg_dl": { "max": 180 }
+  },
+
+  "metabolic_syndrome_threshold": {
+    "_note": "For metabolic syndrome diagnosis (see waist-circumference.json).",
+    "fasting_plasma_glucose_mg_dl": 100
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "_meta": {
+    "source": [
+      "衛生福利部國民健康署 — 成人健康體重標準 (https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=542&pid=9757)",
+      "衛生福利部國民健康署 — 兒童青少年生長身體質量指數(BMI)建議值 (2013)",
+      "中老年人健康促進計畫 — 65歲以上BMI建議範圍"
+    ],
+    "updated": 2022,
+    "notes": "Taiwan uses Asia-Pacific–adjusted cutoffs (overweight ≥24, obese ≥27) rather than WHO global thresholds. The elderly standard uses a higher target range due to sarcopenia and mortality risk evidence in Asian populations."
+  },
+
+  "classifications": {
+    "adult": {
+      "_note": "For adults aged 18–64. Taiwan standard differs from WHO.",
+      "underweight": { "max": 18.4, "label_zh": "體重過輕", "label_en": "Underweight" },
+      "normal":      { "min": 18.5, "max": 23.9, "label_zh": "正常範圍", "label_en": "Normal" },
+      "overweight":  { "min": 24.0, "max": 26.9, "label_zh": "體重過重", "label_en": "Overweight" },
+      "obese_1":     { "min": 27.0, "max": 29.9, "label_zh": "輕度肥胖", "label_en": "Obese Class I" },
+      "obese_2":     { "min": 30.0, "max": 34.9, "label_zh": "中度肥胖", "label_en": "Obese Class II" },
+      "obese_3":     { "min": 35.0, "label_zh": "重度肥胖", "label_en": "Obese Class III" }
+    },
+    "elderly": {
+      "_note": "For adults aged 65+. Higher target range recommended by Taiwan MoHW due to evidence that slightly higher BMI reduces all-cause mortality in older adults and protects against sarcopenia.",
+      "underweight": { "max": 21.9, "label_zh": "體重過輕（建議增重）", "label_en": "Underweight (weight gain advised)" },
+      "normal":      { "min": 22.0, "max": 26.9, "label_zh": "建議體重範圍", "label_en": "Recommended range" },
+      "overweight":  { "min": 27.0, "max": 29.9, "label_zh": "體重過重", "label_en": "Overweight" },
+      "obese":       { "min": 30.0, "label_zh": "肥胖", "label_en": "Obese" }
+    }
+  },
+
+  "adolescent_percentiles": {
+    "_note": "For ages 2–18. BMI is evaluated by age- and sex-specific percentile rather than fixed cutoffs. Values below are approximate 5th/85th/95th percentile BMI thresholds at selected ages.",
+    "_source": "衛生福利部國民健康署兒童青少年生長身體質量指數(BMI)建議值 (2013)",
+    "classification": {
+      "underweight":  { "percentile": "< 5th",    "label_zh": "過輕" },
+      "normal":       { "percentile": "5th–84th", "label_zh": "正常體位" },
+      "overweight":   { "percentile": "85th–94th","label_zh": "過重" },
+      "obese":        { "percentile": "≥ 95th",   "label_zh": "肥胖" }
+    },
+    "reference_values": {
+      "male": [
+        { "age": 10, "p5": 14.2, "p85": 18.0, "p95": 20.3 },
+        { "age": 11, "p5": 14.6, "p85": 18.9, "p95": 21.3 },
+        { "age": 12, "p5": 15.0, "p85": 19.8, "p95": 22.3 },
+        { "age": 13, "p5": 15.4, "p85": 20.7, "p95": 23.1 },
+        { "age": 14, "p5": 15.8, "p85": 21.5, "p95": 23.9 },
+        { "age": 15, "p5": 16.3, "p85": 22.2, "p95": 24.5 },
+        { "age": 16, "p5": 16.8, "p85": 22.7, "p95": 25.0 },
+        { "age": 17, "p5": 17.3, "p85": 23.1, "p95": 25.3 },
+        { "age": 18, "p5": 17.6, "p85": 23.5, "p95": 25.6 }
+      ],
+      "female": [
+        { "age": 10, "p5": 13.7, "p85": 17.8, "p95": 20.5 },
+        { "age": 11, "p5": 14.2, "p85": 18.7, "p95": 21.5 },
+        { "age": 12, "p5": 14.7, "p85": 19.5, "p95": 22.3 },
+        { "age": 13, "p5": 15.2, "p85": 20.2, "p95": 22.9 },
+        { "age": 14, "p5": 15.6, "p85": 20.8, "p95": 23.4 },
+        { "age": 15, "p5": 15.9, "p85": 21.2, "p95": 23.8 },
+        { "age": 16, "p5": 16.2, "p85": 21.5, "p95": 24.1 },
+        { "age": 17, "p5": 16.4, "p85": 21.8, "p95": 24.3 },
+        { "age": 18, "p5": 16.6, "p85": 22.0, "p95": 24.5 }
+      ]
+    }
+  },
+
+  "pregnancy_weight_gain": {
+    "_note": "Pre-pregnancy BMI is used to determine recommended gestational weight gain. Based on IOM (Institute of Medicine) 2009 guidelines, consistent with Taiwan MoHW recommendations.",
+    "_source": "IOM 2009 Weight Gain During Pregnancy; 衛生福利部國健署孕期體重管理",
+    "recommendations": [
+      {
+        "pre_pregnancy_bmi_category": "underweight",
+        "bmi_range": "< 18.5",
+        "total_gain_kg": { "min": 12.5, "max": 18.0 },
+        "weekly_gain_kg_2nd_3rd_trimester": 0.51
+      },
+      {
+        "pre_pregnancy_bmi_category": "normal",
+        "bmi_range": "18.5–24.9",
+        "total_gain_kg": { "min": 11.5, "max": 16.0 },
+        "weekly_gain_kg_2nd_3rd_trimester": 0.42
+      },
+      {
+        "pre_pregnancy_bmi_category": "overweight",
+        "bmi_range": "25.0–29.9",
+        "total_gain_kg": { "min": 7.0, "max": 11.5 },
+        "weekly_gain_kg_2nd_3rd_trimester": 0.28
+      },
+      {
+        "pre_pregnancy_bmi_category": "obese",
+        "bmi_range": "≥ 30.0",
+        "total_gain_kg": { "min": 5.0, "max": 9.0 },
+        "weekly_gain_kg_2nd_3rd_trimester": 0.22
+      }
+    ]
+  }
+}
